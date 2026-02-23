@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9973D787-46E3-44B1-BDF4-7FEC7E9F3ED4}|lab_07_3.it\\lab_07_3.it.vcxproj|C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\lab_07_3.it\\lab_07_3.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9973D787-46E3-44B1-BDF4-7FEC7E9F3ED4}|lab_07_3.it\\lab_07_3.it.vcxproj|solutionrelative:lab_07_3.it\\lab_07_3.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\UnitTest1\\UnitTest1.cpp*",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-23T12:05:28.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab_07_3.it.cpp",
+              "DocumentMoniker": "C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\lab_07_3.it\\lab_07_3.it.cpp",
+              "RelativeDocumentMoniker": "lab_07_3.it\\lab_07_3.it.cpp",
+              "ToolTip": "C:\\Users\\hihry\\OneDrive\\Desktop\\\u0444\u0456\u0437\u043C\u0430\u0442\\\u0410\u041F\\Student\\PR7\\lab_07_3.it\\lab_07_3.it\\lab_07_3.it.cpp",
+              "RelativeToolTip": "lab_07_3.it\\lab_07_3.it.cpp",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T11:56:20.361Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
